@@ -1,0 +1,26 @@
+.box {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.reg-button {
+  background-color: #355382;
+  color: white;
+  font-size: 17px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.reg-input {
+  font-size: 17px;
+  padding: 8px;
+  border-radius: 6px;
+  border-color: #355382;
+  margin-bottom: 11px;
+}

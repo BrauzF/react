@@ -1,0 +1,32 @@
+.box {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: #355382;
+}
+.login-button {
+  background-color: #355382;
+  color: white;
+  font-size: 17px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.login-input1 {
+  font-size: 17px;
+  padding: 8px;
+  border-radius: 6px;
+  border-color: #355382;
+  margin-bottom: 11px;
+}
+
+.login-input2 {
+  font-size: 17px;
+  padding: 8px;
+  border-radius: 6px;
+  border-color: #355382;
+  margin-bottom: 10px;
+}
